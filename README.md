@@ -1,8 +1,12 @@
+<p align="right">
+  <a href="https://www.donationalerts.com/r/cxvimba">
+    <img src="https://img.shields.io/badge/Support_me-DonationAlerts-6366f1?style=flat-square&logo=coffeescript&logoColor=22d3ee&labelColor=0d1117" alt="DonationAlerts">
+  </a>
+</p>
+
 <p align="center">
   <img src="https://static.cd-mikusya.ru/downloads/git-logo/header.webp" alt="cxvimba header" width="100%">
 </p>
-
-<br>
 
 <p align="center">
   <picture>
