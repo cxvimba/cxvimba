@@ -1,4 +1,5 @@
 <p align="right">
+  <img src="https://static.cd-mikusya.ru/downloads/git-logo/views.svg" alt="Profile views">
   <a href="https://www.donationalerts.com/r/cxvimba">
     <img src="https://img.shields.io/badge/Support_me-DonationAlerts-6366f1?style=flat-square&logo=coffeescript&logoColor=22d3ee&labelColor=0d1117" alt="DonationAlerts">
   </a>
